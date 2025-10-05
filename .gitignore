@@ -1,0 +1,21 @@
+# Maven
+/target/
+*/target/
+
+# IDEs
+/.idea/
+/.vscode/
+/nbproject/
+/.classpath
+/.project
+/.settings/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# GlassFish / Community Servers cache
+/.rsp/
+/glassfish7/
+/domains/
+/logs/
